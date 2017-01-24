@@ -9,7 +9,7 @@ The information contained here will also link to the code contributions listed i
 
 ## Organization
 
-This Wiki contains two main categories of information **Data Providers** and **Sandbox Memebers**
+This Wiki contains two main categories of information **Data Providers** and **Sandbox Members**
 
 ### [[Data Providers|Data Providers]]
 The complete list of Data Providers are outlined in a table on this page:  [[Data Provider List|Data Providers]]
