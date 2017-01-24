@@ -1,1 +1,3 @@
-[![Slack](https://assets.brandfolder.com/oh0k24-4ytb20-26iscq/element.png) Slack Channel](https://fintechsandbox.slack.com/)
+[fintechsandbox.slack.com](https://fintechsandbox.slack.com/) | 
+[fintechsandbox.org](https://fintechsandbox.org/) | 
+[@FinTechSandbox](https://twitter.com/fintechsandbox)
