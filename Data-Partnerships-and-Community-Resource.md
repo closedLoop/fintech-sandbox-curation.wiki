@@ -10,9 +10,8 @@ The information contained here will also link to the code contributions listed i
 
 This Wiki contains two main categories of information **Data Providers** and **Sandbox Memebers**
 
-### Data Providers
-
-The complete list of Data Providers are outlined in a table on this page:  Data Providers List
+### [[Data Providers|Data Providers]]
+The complete list of Data Providers are outlined in a table on this page:  [[Data Provider List|Data Providers]]
 
 Each Data Provider has its own page with detailed information about the provider, its products, types of data agreements, contact information, pricing and reviews.
 
@@ -23,9 +22,8 @@ In particular each Data Provider section will have the following subsections:
  * Reviews
  * Primary Contact
 
-### Sandbox Members
-
-The complete list of Sandbox Members are outlined in a table on this page:  Sandbox Member List
+### [[Sandbox Members|Sandbox Members]]
+The complete list of Sandbox Members are outlined in a table on this page: [[Sandbox Member List|Sandbox Members]]
 
 Each Sandbox Member has its own page with detailed biographic, website and contact information.
 
