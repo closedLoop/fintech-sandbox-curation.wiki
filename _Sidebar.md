@@ -4,7 +4,7 @@
 
 ### Sandbox Members
  * [[Member List|Sandbox Members]]
- * New Member Template
+ * [[New Member Template|member_template]]
 
 ### Guides
  * Data Agreement
