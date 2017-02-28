@@ -1,5 +1,6 @@
 This page contains a list of the Data Providers with links to their respective pages
 
+[thomson_reuters](thomson_reuters)
 
 | Name | Public Link | Primary Contact | Twitter | LinkedIn | WWW |
 | ---- | ----------- | --------------- | ------- | -------- | --- |
