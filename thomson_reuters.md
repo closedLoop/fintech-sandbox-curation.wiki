@@ -1,2 +1,2 @@
-thomson_reuters
+Thomson Reuters
 ===============
