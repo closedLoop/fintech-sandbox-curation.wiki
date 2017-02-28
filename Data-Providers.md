@@ -1,33 +1,34 @@
 This page contains a list of the Data Providers with links to their respective pages
 
-| Provider | Resource Page |
-|--------|-------------|
-| [![Thomson Reuters](images/logo-thomsono-reuters.png)](thomson_reuters) | [Thomson Reuters](thomson_reuters) |
-| [![SIX Financial Information](images/six-financial.png)](six_financial_information) | [SIX Financial Information](six_financial_information) |
-| [![FactSet](images/logo-factset.png)](factset) | [FactSet](factset) |
-| [![Xignite](images/xignite_2012_logo_v1a.jpg)](xignite) | [Xignite](xignite) |
-| [![Tradier](images/tradier.png)](tradier) | [Tradier](tradier) |
-| [![Morningstar, Inc.](images/MLOGO_210x45.gif)](morningstar_inc) | [Morningstar, Inc.](morningstar_inc) |
-| [![Benzinga](images/benzinga.jpg)](benzinga) | [Benzinga](benzinga) |
-| [![S&P Global Market Intelligence](images/SPGlobal_MarketIntelligence_3Line_FullColor_Pos_500x265px_0.jpg)](s&p_global_market_intelligence) | [S&P Global Market Intelligence](s&p_global_market_intelligence) |
-| [![Yodlee Interactive](images/Yodlee%20Interactive%20logo_PMS_no%20bkgrd_white.png)](yodlee_interactive) | [Yodlee Interactive](yodlee_interactive) |
-| [![StockTwits](images/StockTwits_BluePNG-d0e33550e7c020848f0b91ff010b7b6d.png)](stocktwits) | [StockTwits](stocktwits) |
-| [![CME Group](images/cmegroup_logo_2%20color_3d%20globe.jpg)](cme_group) | [CME Group](cme_group) |
-| [![TradeBlock](images/TradeBlock.png)](tradeblock) | [TradeBlock](tradeblock) |
-| [![Plaid](images/plaid.png)](plaid) | [Plaid](plaid) |
-| [![Estimize](images/EstimizeLogoColor.png)](estimize) | [Estimize](estimize) |
-| [![Quovo](images/quovo-darkblue_3_2_.jpg)](quovo) | [Quovo](quovo) |
-| [![TagniFi](images/TagniFi%20Logo_0.png)](tagnifi) | [TagniFi](tagnifi) |
-| [![Intrinio](images/Intrinio%20Logo.png)](intrinio) | [Intrinio](intrinio) |
-| [![Zacks](images/zacks%20logo%20edited%204.png)](zacks) | [Zacks](zacks) |
-| [![Quandl](images/quandl-logo.png)](quandl) | [Quandl](quandl) |
-| [![Barchart](images/barchart%20%281%29.gif)](barchart) | [Barchart](barchart) |
-| [![IHS Markit](images/IHSM_logo_Microsoft_Office.png)](ihs_markit) | [IHS Markit](ihs_markit) |
-| [![Exchange Data International](images/edi-logo.png)](exchange_data_international) | [Exchange Data International](exchange_data_international) |
-| [![EDGAR Online](images/logo_EDGAR_Online_300DPI.jpg)](edgar_online) | [EDGAR Online](edgar_online) |
-| [![Dun & Bradstreet](images/DB_WORDMARK_Pantone.png)](dun_&_bradstreet) | [Dun & Bradstreet](dun_&_bradstreet) |
-| [![Moody's Analytics](images/pic21604.jpg)](moody's_analytics) | [Moody's Analytics](moody's_analytics) |
-| [![Data Simply](images/logo-data-simply.png)](data_simply) | [Data Simply](data_simply) |
-| [![Experian](images/EXPERIAN_2CLR_RGB%5B1%5D%5B1%5D%20%281%29.jpg)](experian) | [Experian](experian) |
-| [![Associated Press](images/AP_RGB%20%282%29.png)](associated_press) | [Associated Press](associated_press) |
-| [![Best Credit Data](images/4588483.jpg)](best_credit_data) | [Best Credit Data](best_credit_data) |
+
+| Provider | Resource Page | External Profile | Website | Email | Phone | LinkedIn | Twitter |
+|--------|-------------|----------------|-------|-----|-----|--------|-------|
+| [![Thomson Reuters](images/logo-thomsono-reuters.png)](thomson_reuters) | [Thomson Reuters](thomson_reuters) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/thomson-reuters) |  |  |  |  |  |
+| [![SIX Financial Information](images/six-financial.png)](six_financial_information) | [SIX Financial Information](six_financial_information) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/six-financial-information) |  |  |  |  |  |
+| [![FactSet](images/logo-factset.png)](factset) | [FactSet](factset) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/factset) |  |  |  |  |  |
+| [![Xignite](images/xignite_2012_logo_v1a.jpg)](xignite) | [Xignite](xignite) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/xignite) |  |  |  |  |  |
+| [![Tradier](images/tradier.png)](tradier) | [Tradier](tradier) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/tradier) |  |  |  |  |  |
+| [![Morningstar, Inc.](images/MLOGO_210x45.gif)](morningstar_inc) | [Morningstar, Inc.](morningstar_inc) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/morningstar-inc) |  |  |  |  |  |
+| [![Benzinga](images/benzinga.jpg)](benzinga) | [Benzinga](benzinga) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/benzinga) |  |  |  |  |  |
+| [![S&P Global Market Intelligence](images/SPGlobal_MarketIntelligence_3Line_FullColor_Pos_500x265px_0.jpg)](s&p_global_market_intelligence) | [S&P Global Market Intelligence](s&p_global_market_intelligence) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/sp-global-market-intelligence) |  |  |  |  |  |
+| [![Yodlee Interactive](images/Yodlee%20Interactive%20logo_PMS_no%20bkgrd_white.png)](yodlee_interactive) | [Yodlee Interactive](yodlee_interactive) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/yodlee-interactive) |  |  |  |  |  |
+| [![StockTwits](images/StockTwits_BluePNG-d0e33550e7c020848f0b91ff010b7b6d.png)](stocktwits) | [StockTwits](stocktwits) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/stocktwits) |  |  |  |  |  |
+| [![CME Group](images/cmegroup_logo_2%20color_3d%20globe.jpg)](cme_group) | [CME Group](cme_group) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/cme-group) |  |  |  |  |  |
+| [![TradeBlock](images/TradeBlock.png)](tradeblock) | [TradeBlock](tradeblock) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/tradeblock-0) |  |  |  |  |  |
+| [![Plaid](images/plaid.png)](plaid) | [Plaid](plaid) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/plaid) |  |  |  |  |  |
+| [![Estimize](images/EstimizeLogoColor.png)](estimize) | [Estimize](estimize) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/estimize) |  |  |  |  |  |
+| [![Quovo](images/quovo-darkblue_3_2_.jpg)](quovo) | [Quovo](quovo) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/quovo) |  |  |  |  |  |
+| [![TagniFi](images/TagniFi%20Logo_0.png)](tagnifi) | [TagniFi](tagnifi) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/tagnifi) |  |  |  |  |  |
+| [![Intrinio](images/Intrinio%20Logo.png)](intrinio) | [Intrinio](intrinio) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/intrinio) |  |  |  |  |  |
+| [![Zacks](images/zacks%20logo%20edited%204.png)](zacks) | [Zacks](zacks) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/zacks) |  |  |  |  |  |
+| [![Quandl](images/quandl-logo.png)](quandl) | [Quandl](quandl) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/quandl) |  |  |  |  |  |
+| [![Barchart](images/barchart%20%281%29.gif)](barchart) | [Barchart](barchart) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/barchart) |  |  |  |  |  |
+| [![IHS Markit](images/IHSM_logo_Microsoft_Office.png)](ihs_markit) | [IHS Markit](ihs_markit) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/ihs-markit) |  |  |  |  |  |
+| [![Exchange Data International](images/edi-logo.png)](exchange_data_international) | [Exchange Data International](exchange_data_international) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/exchange-data-international) |  |  |  |  |  |
+| [![EDGAR Online](images/logo_EDGAR_Online_300DPI.jpg)](edgar_online) | [EDGAR Online](edgar_online) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/edgar-online) |  |  |  |  |  |
+| [![Dun & Bradstreet](images/DB_WORDMARK_Pantone.png)](dun_&_bradstreet) | [Dun & Bradstreet](dun_&_bradstreet) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/dun-bradstreet) |  |  |  |  |  |
+| [![Moody's Analytics](images/pic21604.jpg)](moody's_analytics) | [Moody's Analytics](moody's_analytics) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/moodys-analytics) |  |  |  |  |  |
+| [![Data Simply](images/logo-data-simply.png)](data_simply) | [Data Simply](data_simply) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/data-simply) |  |  |  |  |  |
+| [![Experian](images/EXPERIAN_2CLR_RGB%5B1%5D%5B1%5D%20%281%29.jpg)](experian) | [Experian](experian) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/experian) |  |  |  |  |  |
+| [![Associated Press](images/AP_RGB%20%282%29.png)](associated_press) | [Associated Press](associated_press) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/associated-press) |  |  |  |  |  |
+| [![Best Credit Data](images/4588483.jpg)](best_credit_data) | [Best Credit Data](best_credit_data) | [![Fintech Sandbox Profile](images/logos/external_link.png)](http://fintechsandbox.org/partner/best-credit-data) |  |  |  |  |  |
