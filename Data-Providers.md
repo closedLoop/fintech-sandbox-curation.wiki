@@ -1,10 +1,4 @@
 This page contains a list of the Data Providers with links to their respective pages
-
-[thomson_reuters](asdf)
-
-| Name | Public Link | Primary Contact | Twitter | LinkedIn | WWW |
-| ---- | ----------- | --------------- | ------- | -------- | --- |
-| [[images/estimize.png|alt=Estimize]] | [![Link](images/link.png)](http://fintechsandbox.org/partner/estimize) | jeremy@estimize.com | http://fintechsandbox.org/%40Estimize | https://www.linkedin.com/company/estimize | http://www.estimize.com/ |
 | Provider | Resource Page |
 | -------- | ------------- |
 | ![Thomson Reuters](images/logo-thomsono-reuters.png)](thomson_reuters) | [Thomson Reuters](thomson_reuters) |
@@ -36,3 +30,4 @@ This page contains a list of the Data Providers with links to their respective p
 | ![Experian](images/EXPERIAN_2CLR_RGB%5B1%5D%5B1%5D%20%281%29.jpg)](experian) | [Experian](experian) |
 | ![Associated Press](images/AP_RGB%20%282%29.png)](associated_press) | [Associated Press](associated_press) |
 | ![Best Credit Data](images/4588483.jpg)](best_credit_data) | [Best Credit Data](best_credit_data) |
+
