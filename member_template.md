@@ -31,3 +31,7 @@
 
 ### Contributed To ###
 Links to repos and wiki articles with details
+
+### Product Description ###
+A description of the product being offered (very similar format to Data-Provider)
+
