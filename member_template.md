@@ -1,4 +1,4 @@
-[[images/alpacadb.png]]
+[[images/{ name }.png]]
 { name }
 ========
 <a href="{ website }">{ website }</a>
@@ -30,4 +30,4 @@
 | <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
 
 ### Contributed To ###
-Links to repos and wiki articles with details
+Links to repos and wiki articles with details to record their **Give Backs**
