@@ -1,0 +1,58 @@
+[[images/cme_group.jpg]]
+CME Group
+========
+<a href="http://www.cmegroup.com">http://www.cmegroup.com</a>
+
+CME Group, the world’s leading and most diverse derivatives marketplace, is where the world comes to manage risk. Our exchanges offer the widest range of global benchmark products across all major asset classes, as well as clearing and settlement services for exchange-traded and over-the-counter products.
+
+###Contact Info###
+* <a href="mailto:MarketTechSales@cmegroup.com"><img src="images/icons/email.png" width="50px"></img>MarketTechSales@cmegroup.com</a>
+* <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>
+
+###Company Info###
+<a href="https://www.linkedin.com/company/5499?trk=vsrp_companies_cluster_name&trkInfo=VSRPsearchId%3A492697991440181428214%2CVSRPtargetId%3A5499%2CVSRPcmpt%3Acompanies_cluster"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/5499?trk=vsrp_companies_cluster_name&trkInfo=VSRPsearchId%3A492697991440181428214%2CVSRPtargetId%3A5499%2CVSRPcmpt%3Acompanies_cluster</a>
+<a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a>
+<a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a>
+
+###Social Media###
+<a href="{ twitter }"><img src="images/icons/twitter.png" width="50px"></img>{ twitter }</a>
+<a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a>
+<a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a>
+
+##Sandbox Member:##
+* Data Provider Since: { provider_start_date }
+
+###Contact Information###
+
+| Profile | Name | Role | Email Address | LinkedIn | Twitter | Slack | Skills |
+|---------|------|------|---------------|----------|---------|-------|--------|
+| <img src="{ person1_image }" width="50px"> | { person1_name } | { person1_role } | { person1_email } | { person1_linkedin } | { person1_twitter } | { person1_slack } | { person1_skills } |
+
+# Products #
+Below is a list of Products offered by this data provider.
+
+### Sample Product ###
+{ product1_description }
+
+**Business Model Specs:**
+* Cost or Licensing Structures: { product1_costs }
+
+**Technical Specs:**
+ * Delivery Method: { product1_delivery_method }
+ * Update Frequency: { product1_update_frequency }
+
+**Marketing Materials** (list of pdfs or files that have been uploaded to the wiki)
+ * { product1_marketing_doc_1 }
+ * { product1_marketing_doc_2 }
+
+ **Technical Documents** (list of pdfs or files that have been uploaded to the wiki)
+  * { product1_technical_doc_1 }
+  * { product1_technical_doc_2 }
+
+# Reviews #
+
+### { review1_sandbox_member }: { review1_date } ###
+{ review1_text }
+
+### { review2_sandbox_member }: { review2_date } ###
+{ review2_text }
