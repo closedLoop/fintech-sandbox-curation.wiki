@@ -2,29 +2,26 @@
 Quovo
 ========
 <a href="http://www.quovo.com">http://www.quovo.com</a>
+<a href="http://fintechsandbox.org/partner/quovo">Public Sandbox Description</a>
 
 Quovo is a data platform providing insights and connectivity for millions of financial accounts across thousands of institutions. With industry-leading APIs, modular applications, and enterprise solutions, Quovo makes it easier than ever to connect with your client’s financial life. Today, hundreds of institutions, thousands of advisors, and millions of end-users rely on Quovo’s technology for account aggregation, bank authentication and ongoing insights to build better financial futures.
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Quovo&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Quovo?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Quovo</a> ##
 
-###Contact Info###
-<a href="mailto:info@quovo.com"><img src="images/icons/email.png" width="50px"></img>info@quovo.com</a>
+###Information###
 
-<a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>
+| Contact | Details |
+| :-- | :-- |
+| <a href="mailto:info@quovo.com"><img src="images/icons/email.png" width="50px"></img>info@quovo.com</a> | <a href="https://www.linkedin.com/company/quovo"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/quovo</a> |
+| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
 
-###Company Info###
-<a href="https://www.linkedin.com/company/quovo"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/quovo</a>
+| Social Media |
+| --- |
+| <a href="https://twitter.com/quovo"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/quovo</a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-<a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a>
-
-<a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a>
-
-###Social Media###
-<a href="https://twitter.com/quovo"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/quovo</a>
-
-<a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a>
-
-<a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a>
 
 ##Sandbox Member:##
 * Data Provider Since: { provider_start_date }

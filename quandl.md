@@ -2,29 +2,26 @@
 Quandl
 ========
 <a href="https://quandl.com">https://quandl.com</a>
+<a href="http://fintechsandbox.org/partner/quandl">Public Sandbox Description</a>
 
 Quandl is a Data Platform
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Quandl&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Quandl?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Quandl</a> ##
 
-###Contact Info###
-<a href="mailto:chris.harding@quandl.com"><img src="images/icons/email.png" width="50px"></img>chris.harding@quandl.com</a>
+###Information###
 
-<a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>
+| Contact | Details |
+| :-- | :-- |
+| <a href="mailto:chris.harding@quandl.com"><img src="images/icons/email.png" width="50px"></img>chris.harding@quandl.com</a> | <a href="https://www.linkedin.com/company/quandl"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/quandl</a> |
+| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
 
-###Company Info###
-<a href="https://www.linkedin.com/company/quandl"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/quandl</a>
+| Social Media |
+| --- |
+| <a href="https://twitter.com/quandl"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/quandl</a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-<a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a>
-
-<a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a>
-
-###Social Media###
-<a href="https://twitter.com/quandl"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/quandl</a>
-
-<a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a>
-
-<a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a>
 
 ##Sandbox Member:##
 * Data Provider Since: { provider_start_date }

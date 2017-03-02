@@ -2,29 +2,26 @@
 Morningstar, Inc.
 ========
 <a href="http://corporate1.morningstar.com/US/How-Morningstar-Helps-Alliances-and-Redistributors/">http://corporate1.morningstar.com/US/How-Morningstar-Helps-Alliances-and-Redistributors/</a>
+<a href="http://fintechsandbox.org/partner/morningstar-inc">Public Sandbox Description</a>
 
 Enhance Solutions With Quality Content
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Morningstar, Inc.&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Morningstar, Inc.?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Morningstar, Inc.</a> ##
 
-###Contact Info###
-<a href="mailto:Morningstar@morningstar.com"><img src="images/icons/email.png" width="50px"></img>Morningstar@morningstar.com</a>
+###Information###
 
-<a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>
+| Contact | Details |
+| :-- | :-- |
+| <a href="mailto:Morningstar@morningstar.com"><img src="images/icons/email.png" width="50px"></img>Morningstar@morningstar.com</a> | <a href="https://www.linkedin.com/company/morningstar"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/morningstar</a> |
+| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
 
-###Company Info###
-<a href="https://www.linkedin.com/company/morningstar"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/morningstar</a>
+| Social Media |
+| --- |
+| <a href="{ twitter }"><img src="images/icons/twitter.png" width="50px"></img>{ twitter }</a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-<a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a>
-
-<a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a>
-
-###Social Media###
-<a href="{ twitter }"><img src="images/icons/twitter.png" width="50px"></img>{ twitter }</a>
-
-<a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a>
-
-<a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a>
 
 ##Sandbox Member:##
 * Data Provider Since: { provider_start_date }

@@ -2,29 +2,26 @@
 IHS Markit
 ========
 <a href="https://www.markit.com/">https://www.markit.com/</a>
+<a href="http://fintechsandbox.org/partner/ihs-markit">Public Sandbox Description</a>
 
 Start with Markit.  We provide growing companies with the information and data they need to scale their business and enhance their products.  
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to IHS Markit&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to IHS Markit?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to IHS Markit</a> ##
 
-###Contact Info###
-<a href="mailto:{ email }"><img src="images/icons/email.png" width="50px"></img>{ email }</a>
+###Information###
 
-<a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>
+| Contact | Details |
+| :-- | :-- |
+| <a href="mailto:{ email }"><img src="images/icons/email.png" width="50px"></img>{ email }</a> | <a href="https://www.linkedin.com/company/9173?trk=tyah&trkInfo=clickedVertical%3Acompany%2CclickedEntityId%3A9173%2Cidx%3A2-1-4%2CtarId%3A1456257233374%2Ctas%3Amarkit"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/9173?trk=tyah&trkInfo=clickedVertical%3Acompany%2CclickedEntityId%3A9173%2Cidx%3A2-1-4%2CtarId%3A1456257233374%2Ctas%3Amarkit</a> |
+| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
 
-###Company Info###
-<a href="https://www.linkedin.com/company/9173?trk=tyah&trkInfo=clickedVertical%3Acompany%2CclickedEntityId%3A9173%2Cidx%3A2-1-4%2CtarId%3A1456257233374%2Ctas%3Amarkit"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/9173?trk=tyah&trkInfo=clickedVertical%3Acompany%2CclickedEntityId%3A9173%2Cidx%3A2-1-4%2CtarId%3A1456257233374%2Ctas%3Amarkit</a>
+| Social Media |
+| --- |
+| <a href="https://twitter.com/Markit?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/Markit?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor</a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-<a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a>
-
-<a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a>
-
-###Social Media###
-<a href="https://twitter.com/Markit?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/Markit?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor</a>
-
-<a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a>
-
-<a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a>
 
 ##Sandbox Member:##
 * Data Provider Since: { provider_start_date }

@@ -2,29 +2,26 @@
 Intrinio
 ========
 <a href="https://www.intrinio.com/">https://www.intrinio.com/</a>
+<a href="http://fintechsandbox.org/partner/intrinio">Public Sandbox Description</a>
 
 Intrinio provides access to a wealth of financial data through an API for the lowest cost in the world. 
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Intrinio&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Intrinio?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Intrinio</a> ##
 
-###Contact Info###
-<a href="mailto:cfarley@intrinio.com"><img src="images/icons/email.png" width="50px"></img>cfarley@intrinio.com</a>
+###Information###
 
-<a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>
+| Contact | Details |
+| :-- | :-- |
+| <a href="mailto:cfarley@intrinio.com"><img src="images/icons/email.png" width="50px"></img>cfarley@intrinio.com</a> | <a href="https://www.linkedin.com/company/intrinio"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/intrinio</a> |
+| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
 
-###Company Info###
-<a href="https://www.linkedin.com/company/intrinio"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/intrinio</a>
+| Social Media |
+| --- |
+| <a href="https://twitter.com/intrinio"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/intrinio</a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-<a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a>
-
-<a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a>
-
-###Social Media###
-<a href="https://twitter.com/intrinio"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/intrinio</a>
-
-<a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a>
-
-<a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a>
 
 ##Sandbox Member:##
 * Data Provider Since: { provider_start_date }

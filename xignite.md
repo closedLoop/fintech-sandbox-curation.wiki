@@ -2,29 +2,26 @@
 Xignite
 ========
 <a href="http://www.xignite.com">http://www.xignite.com</a>
+<a href="http://fintechsandbox.org/partner/xignite">Public Sandbox Description</a>
 
 Xignite, Inc. is the leading provider of market data cloud solutions.  Xignite makes sourcing and integrating real-time and reference market data into apps and devices easy and more cost-effective than alternative data feeds.  The Silicon Valley-based company is helping fuel FinTech innovation by powering web sites and apps for more than 1000 financial services, media, software and corporate clients, including FinTech standouts Betterment, FutureAdvisor, Personal Capital, SigFig, StockTwits, Wealthfront, Wealthminder and Yodlee.  The company’s platform also powers private data distribution solutions for exchanges, market data vendors and financial institutions, including NASDAQ OMX, NYSE Technologies, Direct Edge and SIX Financial Information.
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Xignite&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Xignite?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Xignite</a> ##
 
-###Contact Info###
-<a href="mailto:fintechsandbox@xignite.com"><img src="images/icons/email.png" width="50px"></img>fintechsandbox@xignite.com</a>
+###Information###
 
-<a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>
+| Contact | Details |
+| :-- | :-- |
+| <a href="mailto:fintechsandbox@xignite.com"><img src="images/icons/email.png" width="50px"></img>fintechsandbox@xignite.com</a> | <a href="https://www.linkedin.com/company/xignite"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/xignite</a> |
+| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
 
-###Company Info###
-<a href="https://www.linkedin.com/company/xignite"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/xignite</a>
+| Social Media |
+| --- |
+| <a href="https://twitter.com/xignite"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/xignite</a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-<a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a>
-
-<a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a>
-
-###Social Media###
-<a href="https://twitter.com/xignite"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/xignite</a>
-
-<a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a>
-
-<a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a>
 
 ##Sandbox Member:##
 * Data Provider Since: { provider_start_date }

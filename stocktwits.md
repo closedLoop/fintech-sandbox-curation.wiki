@@ -2,29 +2,26 @@
 StockTwits
 ========
 <a href="http://stocktwits.com">http://stocktwits.com</a>
+<a href="http://fintechsandbox.org/partner/stocktwits">Public Sandbox Description</a>
 
 StockTwits is the largest social network for investors and traders to contribute ideas on trading, sentiment, and breaking news, in real time. With over 70 thousand messages a day, StockTwits provides a global perspective to local trends in the market.
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to StockTwits&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to StockTwits?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to StockTwits</a> ##
 
-###Contact Info###
-<a href="mailto:pierce@stocktwits.com"><img src="images/icons/email.png" width="50px"></img>pierce@stocktwits.com</a>
+###Information###
 
-<a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>
+| Contact | Details |
+| :-- | :-- |
+| <a href="mailto:pierce@stocktwits.com"><img src="images/icons/email.png" width="50px"></img>pierce@stocktwits.com</a> | <a href="https://www.linkedin.com/company/stocktwits"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/stocktwits</a> |
+| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
 
-###Company Info###
-<a href="https://www.linkedin.com/company/stocktwits"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/stocktwits</a>
+| Social Media |
+| --- |
+| <a href="https://twitter.com/StockTwits"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/StockTwits</a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-<a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a>
-
-<a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a>
-
-###Social Media###
-<a href="https://twitter.com/StockTwits"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/StockTwits</a>
-
-<a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a>
-
-<a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a>
 
 ##Sandbox Member:##
 * Data Provider Since: { provider_start_date }

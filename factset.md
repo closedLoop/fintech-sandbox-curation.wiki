@@ -2,29 +2,26 @@
 FactSet
 ========
 <a href="http://www.factset.com/">http://www.factset.com/</a>
+<a href="http://fintechsandbox.org/partner/factset">Public Sandbox Description</a>
 
 FactSet is a leading provider of financial data and analytic applications for investment professionals around the globe. Partner with FactSet for your data needs and gain a solution that encompasses best-of-breed content and powerful delivery options. From market and industry intelligence to detailed company information, FactSet combines global coverage, deep history, and unparalleled transparency. FactSet will work with you and your data delivery requirements to make sure you get the data you need, delivered the way you want it.
 
 ## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to FactSet&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to FactSet?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to FactSet</a> ##
 
-###Contact Info###
-<a href="mailto:fintech_sandbox@factset.com"><img src="images/icons/email.png" width="50px"></img>fintech_sandbox@factset.com</a>
+###Information###
 
-<a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>
+| Contact | Details |
+| :-- | :-- |
+| <a href="mailto:fintech_sandbox@factset.com"><img src="images/icons/email.png" width="50px"></img>fintech_sandbox@factset.com</a> | <a href="https://www.linkedin.com/company/factset"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/factset</a> |
+| <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>    | <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a> |
+| | <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a> |
 
-###Company Info###
-<a href="https://www.linkedin.com/company/factset"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/factset</a>
+| Social Media |
+| --- |
+| <a href="https://twitter.com/FactSet"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/FactSet</a> |
+| <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a> |
+| <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a> |
 
-<a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a>
-
-<a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a>
-
-###Social Media###
-<a href="https://twitter.com/FactSet"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/FactSet</a>
-
-<a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a>
-
-<a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a>
 
 ##Sandbox Member:##
 * Data Provider Since: { provider_start_date }
