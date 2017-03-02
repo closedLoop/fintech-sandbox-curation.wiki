@@ -5,18 +5,25 @@ CME Group
 
 CME Group, the world’s leading and most diverse derivatives marketplace, is where the world comes to manage risk. Our exchanges offer the widest range of global benchmark products across all major asset classes, as well as clearing and settlement services for exchange-traded and over-the-counter products.
 
+## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to CME Group&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to CME Group?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to CME Group</a> ##
+
 ###Contact Info###
-* <a href="mailto:MarketTechSales@cmegroup.com"><img src="images/icons/email.png" width="50px"></img>MarketTechSales@cmegroup.com</a>
-* <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>
+<a href="mailto:MarketTechSales@cmegroup.com"><img src="images/icons/email.png" width="50px"></img>MarketTechSales@cmegroup.com</a>
+
+<a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>
 
 ###Company Info###
 <a href="https://www.linkedin.com/company/5499?trk=vsrp_companies_cluster_name&trkInfo=VSRPsearchId%3A492697991440181428214%2CVSRPtargetId%3A5499%2CVSRPcmpt%3Acompanies_cluster"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/5499?trk=vsrp_companies_cluster_name&trkInfo=VSRPsearchId%3A492697991440181428214%2CVSRPtargetId%3A5499%2CVSRPcmpt%3Acompanies_cluster</a>
+
 <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a>
+
 <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a>
 
 ###Social Media###
 <a href="{ twitter }"><img src="images/icons/twitter.png" width="50px"></img>{ twitter }</a>
+
 <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a>
+
 <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a>
 
 ##Sandbox Member:##

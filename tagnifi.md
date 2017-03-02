@@ -5,18 +5,25 @@ TagniFi
 
 TagniFi is bringing financial data into the modern age with affordable subscriptions for investment-grade data.
 
+## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to TagniFi&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to TagniFi?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to TagniFi</a> ##
+
 ###Contact Info###
-* <a href="mailto:chads@tagnifi.com"><img src="images/icons/email.png" width="50px"></img>chads@tagnifi.com</a>
-* <a href="tel:8777640100"><img src="images/icons/phone.png" width="50px"></img>8777640100</a>
+<a href="mailto:chads@tagnifi.com"><img src="images/icons/email.png" width="50px"></img>chads@tagnifi.com</a>
+
+<a href="tel:8777640100"><img src="images/icons/phone.png" width="50px"></img>8777640100</a>
 
 ###Company Info###
 <a href="http://linkedin.com/company/tagnifi"><img src="images/icons/linkedin.png" width="50px"></img>http://linkedin.com/company/tagnifi</a>
+
 <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a>
+
 <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a>
 
 ###Social Media###
 <a href="http://twitter.com/tagnifi"><img src="images/icons/twitter.png" width="50px"></img>http://twitter.com/tagnifi</a>
+
 <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a>
+
 <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a>
 
 ##Sandbox Member:##

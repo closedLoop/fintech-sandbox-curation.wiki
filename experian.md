@@ -5,18 +5,25 @@ Experian
 
 Experian Business Information Services is a leader in providing data and predictive insights to organizations, helping them mitigate risk and improve profitability. The company’s business database provides comprehensive, third-party-verified information on 99.9 percent of all U.S. companies, with the industry’s most extensive data on the broad spectrum of small and midsize businesses.
 
+## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Experian&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Experian?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Experian</a> ##
+
 ###Contact Info###
-* <a href="mailto:mark.dinicola@experian.com"><img src="images/icons/email.png" width="50px"></img>mark.dinicola@experian.com</a>
-* <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>
+<a href="mailto:mark.dinicola@experian.com"><img src="images/icons/email.png" width="50px"></img>mark.dinicola@experian.com</a>
+
+<a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>
 
 ###Company Info###
 <a href="http://www.linkedin.com/company/experian"><img src="images/icons/linkedin.png" width="50px"></img>http://www.linkedin.com/company/experian</a>
+
 <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a>
+
 <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a>
 
 ###Social Media###
 <a href="{ twitter }"><img src="images/icons/twitter.png" width="50px"></img>{ twitter }</a>
+
 <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a>
+
 <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a>
 
 ##Sandbox Member:##

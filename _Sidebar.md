@@ -1,6 +1,6 @@
 ### Data Providers
  * [[Provider List|Data Providers]]
- * New Provider Template
+ * [[New Provider Template|provider_template]]
 
 ### Sandbox Members
  * [[Member List|Sandbox Members]]

@@ -5,18 +5,25 @@ Data Simply
 
 Data Simply uses machine intelligence to see insights from unstructured data (words) to solve the hardest problems in business. We've trained our proprietary semantic engine to give financial professionals an information advantage. We analyze large volumes of words in company SEC filings, turning that into actionable financial signals. It lets you easily get beyond the numbers. Now analysts see what to focus on, bankers know their clients faster, and asset managers can be proactive. More broadly, our engine can be used to mine words in other types of documents for risk management and related outcomes. Developed by our team with deep financial services and engineering expertise, the technology is used by some of biggest financial firms in the world.
 
+## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Data Simply&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Data Simply?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Data Simply</a> ##
+
 ###Contact Info###
-* <a href="mailto:info@datasimply.com"><img src="images/icons/email.png" width="50px"></img>info@datasimply.com</a>
-* <a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>
+<a href="mailto:info@datasimply.com"><img src="images/icons/email.png" width="50px"></img>info@datasimply.com</a>
+
+<a href="tel:{ phone }"><img src="images/icons/phone.png" width="50px"></img>{ phone }</a>
 
 ###Company Info###
 <a href="{ linkedin }"><img src="images/icons/linkedin.png" width="50px"></img>{ linkedin }</a>
+
 <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a>
+
 <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a>
 
 ###Social Media###
 <a href="https://twitter.com/datasimply"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/datasimply</a>
+
 <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a>
+
 <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a>
 
 ##Sandbox Member:##

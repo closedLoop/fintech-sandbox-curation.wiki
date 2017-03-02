@@ -5,18 +5,25 @@ Benzinga
 
 Who we are
 
+## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Benzinga&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Benzinga?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Benzinga</a> ##
+
 ###Contact Info###
-* <a href="mailto:licensing@benzinga.com"><img src="images/icons/email.png" width="50px"></img>licensing@benzinga.com</a>
-* <a href="tel:+1-248-636-1322"><img src="images/icons/phone.png" width="50px"></img>+1-248-636-1322</a>
+<a href="mailto:licensing@benzinga.com"><img src="images/icons/email.png" width="50px"></img>licensing@benzinga.com</a>
+
+<a href="tel:+1-248-636-1322"><img src="images/icons/phone.png" width="50px"></img>+1-248-636-1322</a>
 
 ###Company Info###
 <a href="https://www.linkedin.com/company/benzinga"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/benzinga</a>
+
 <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a>
+
 <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a>
 
 ###Social Media###
 <a href="http://twitter.com/Benzinga"><img src="images/icons/twitter.png" width="50px"></img>http://twitter.com/Benzinga</a>
+
 <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a>
+
 <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a>
 
 ##Sandbox Member:##

@@ -5,18 +5,25 @@ Zacks
 
 Zacks began in 1978 collecting the individual EPS estimates for over 4,400 US and Canadian companies made by 3,000 analysts employed by 180 US brokerage firms. We aggregate this information to form the consensus of the brokerage analyst estimates of future earnings per share, and in fact, we originated the concept of the EPS surprise in 1981 by comparing reported EPS to our consensus of analyst EPS forecasts for the quarter. In the early 1990s, we developed consensus estimates of other key investment metrics such as brokerage analyst stock ratings, forecasts of future sales, and target prices.
 
+## <a href="mailto:info@fintechsandbox.org?subject=Request introduction to Zacks&Body=FinTech Sandbox%2c%0d    Could you please introduce my firm to Zacks?%0dWe are interested in learning more.%0d%0dThank you">Click here to be introduced to Zacks</a> ##
+
 ###Contact Info###
-* <a href="mailto:bsheehy@zacks.com"><img src="images/icons/email.png" width="50px"></img>bsheehy@zacks.com</a>
-* <a href="tel:312-265-9366"><img src="images/icons/phone.png" width="50px"></img>312-265-9366</a>
+<a href="mailto:bsheehy@zacks.com"><img src="images/icons/email.png" width="50px"></img>bsheehy@zacks.com</a>
+
+<a href="tel:312-265-9366"><img src="images/icons/phone.png" width="50px"></img>312-265-9366</a>
 
 ###Company Info###
 <a href="https://www.linkedin.com/company/zacks-investment-research"><img src="images/icons/linkedin.png" width="50px"></img>https://www.linkedin.com/company/zacks-investment-research</a>
+
 <a href="{ crunchbase }"><img src="images/icons/crunchbase.jpg" width="50px"></img>{ crunchbase }</a>
+
 <a href="{ google-plus }"><img src="images/icons/google-plus.png" width="50px"></img>{ google-plus }</a>
 
 ###Social Media###
 <a href="https://twitter.com/zacksresearch"><img src="images/icons/twitter.png" width="50px"></img>https://twitter.com/zacksresearch</a>
+
 <a href="{ instagram }"><img src="images/icons/instagram.png" width="50px"></img>{ instagram }</a>
+
 <a href="{ facebook }"><img src="images/icons/facebook.png" width="50px"></img>{ facebook }</a>
 
 ##Sandbox Member:##
