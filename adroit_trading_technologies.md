@@ -1,4 +1,4 @@
-[[images/Adroit Trading Technologies.png]]
+[[images/adroit_trading_technologies.png]]
 Adroit Trading Technologies
 ========
 <a href="http://www.adroit-tt.com/">http://www.adroit-tt.com/</a>

@@ -1,4 +1,4 @@
-[[images/Capitalize Nation.png]]
+[[images/capitalize_nation.png]]
 Capitalize Nation
 ========
 <a href="http://capitalizenation.com/">http://capitalizenation.com/</a>

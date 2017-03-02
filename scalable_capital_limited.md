@@ -1,4 +1,4 @@
-[[images/Scalable Capital Limited.png]]
+[[images/scalable_capital_limited.png]]
 Scalable Capital Limited
 ========
 <a href="https://uk.scalable.capital">https://uk.scalable.capital</a>

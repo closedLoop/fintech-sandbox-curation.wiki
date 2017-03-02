@@ -1,4 +1,4 @@
-[[images/AlpacaDB.png]]
+[[images/alpacadb.png]]
 AlpacaDB
 ========
 <a href="http://www.alpaca.ai/">http://www.alpaca.ai/</a>

@@ -1,4 +1,4 @@
-[[images/Datavore Labs.png]]
+[[images/datavore_labs.png]]
 Datavore Labs
 ========
 <a href="http://www.datavorelabs.com">http://www.datavorelabs.com</a>

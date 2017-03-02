@@ -1,4 +1,4 @@
-[[images/{ name }.png]]
+[[images/{ logo }]]
 { name }
 ========
 <a href="{ website }">{ website }</a>

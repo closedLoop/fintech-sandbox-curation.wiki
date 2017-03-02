@@ -1,4 +1,4 @@
-[[images/Finfox.png]]
+[[images/finfox.png]]
 Finfox
 ========
 <a href="https://www.finfox.co">https://www.finfox.co</a>

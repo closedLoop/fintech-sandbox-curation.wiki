@@ -1,4 +1,4 @@
-[[images/Virtual Cove.png]]
+[[images/virtual_cove.png]]
 Virtual Cove
 ========
 <a href="http://www.virtualcove.com/">http://www.virtualcove.com/</a>

@@ -1,4 +1,4 @@
-[[images/AlphaStreet.png]]
+[[images/alphastreet.png]]
 AlphaStreet
 ========
 <a href="http://alpha-street.com/">http://alpha-street.com/</a>

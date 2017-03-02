@@ -1,4 +1,4 @@
-[[images/EverSafe.png]]
+[[images/eversafe.png]]
 EverSafe
 ========
 <a href="https://www.eversafe.com/">https://www.eversafe.com/</a>

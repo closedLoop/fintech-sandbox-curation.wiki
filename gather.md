@@ -1,4 +1,4 @@
-[[images/Gather.png]]
+[[images/gather.png]]
 Gather
 ========
 <a href="http://www.gatherins.com/">http://www.gatherins.com/</a>

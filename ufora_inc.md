@@ -1,4 +1,4 @@
-[[images/Ufora, Inc..png]]
+[[images/ufora_inc.png]]
 Ufora, Inc.
 ========
 <a href="http://www.ufora.com/">http://www.ufora.com/</a>

@@ -1,4 +1,4 @@
-[[images/Income&.png]]
+[[images/income&.png]]
 Income&
 ========
 <a href="https://www.incomeand.com/">https://www.incomeand.com/</a>

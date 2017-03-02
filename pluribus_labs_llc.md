@@ -1,4 +1,4 @@
-[[images/Pluribus Labs LLC.png]]
+[[images/pluribus_labs_llc.png]]
 Pluribus Labs LLC
 ========
 <a href="http://www.pluribuslabs.com/">http://www.pluribuslabs.com/</a>

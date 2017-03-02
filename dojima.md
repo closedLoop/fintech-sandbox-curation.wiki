@@ -1,4 +1,4 @@
-[[images/Dojima.png]]
+[[images/dojima.png]]
 Dojima
 ========
 <a href="http://www.dojima-solutions.com/">http://www.dojima-solutions.com/</a>

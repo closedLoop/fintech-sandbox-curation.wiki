@@ -1,4 +1,4 @@
-[[images/Petal.png]]
+[[images/petal.png]]
 Petal
 ========
 <a href="http://petalcard.com/">http://petalcard.com/</a>

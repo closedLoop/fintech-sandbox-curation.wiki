@@ -1,4 +1,4 @@
-[[images/Peeptrade.png]]
+[[images/peeptrade.jpg]]
 Peeptrade
 ========
 <a href="https://peeptrade.com/">https://peeptrade.com/</a>

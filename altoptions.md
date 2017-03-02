@@ -1,4 +1,4 @@
-[[images/AltOptions.png]]
+[[images/altoptions.png]]
 AltOptions
 ========
 <a href="https://alt-options.com/">https://alt-options.com/</a>

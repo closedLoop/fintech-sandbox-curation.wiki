@@ -1,4 +1,4 @@
-[[images/Kyper Data Technologies.png]]
+[[images/kyper_data_technologies.png]]
 Kyper Data Technologies
 ========
 <a href="http://www.kyper.com/">http://www.kyper.com/</a>

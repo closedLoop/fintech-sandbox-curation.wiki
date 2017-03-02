@@ -1,4 +1,4 @@
-[[images/Quotail.png]]
+[[images/quotail.png]]
 Quotail
 ========
 <a href="http://www.quotail.co/">http://www.quotail.co/</a>

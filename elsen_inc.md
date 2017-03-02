@@ -1,4 +1,4 @@
-[[images/Elsen, Inc..png]]
+[[images/elsen_inc.png]]
 Elsen, Inc.
 ========
 <a href="https://elsen.co">https://elsen.co</a>

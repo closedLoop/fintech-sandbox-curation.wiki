@@ -1,4 +1,4 @@
-[[images/ForwardLane.png]]
+[[images/forwardlane.png]]
 ForwardLane
 ========
 <a href="http://forwardlane.com/">http://forwardlane.com/</a>

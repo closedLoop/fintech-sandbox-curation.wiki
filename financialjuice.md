@@ -1,4 +1,4 @@
-[[images/FinancialJuice.png]]
+[[images/financialjuice.png]]
 FinancialJuice
 ========
 <a href="http://www.financialjuice.com/">http://www.financialjuice.com/</a>

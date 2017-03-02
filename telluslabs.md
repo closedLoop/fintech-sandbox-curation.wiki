@@ -1,4 +1,4 @@
-[[images/TellusLabs.png]]
+[[images/telluslabs.png]]
 TellusLabs
 ========
 <a href="http://www.telluslabs.com/">http://www.telluslabs.com/</a>

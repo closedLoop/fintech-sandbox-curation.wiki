@@ -1,4 +1,4 @@
-[[images/EquityZen.png]]
+[[images/equityzen.png]]
 EquityZen
 ========
 <a href="https://equityzen.com/">https://equityzen.com/</a>

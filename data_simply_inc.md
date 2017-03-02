@@ -1,4 +1,4 @@
-[[images/Data Simply, Inc..png]]
+[[images/data_simply_inc.png]]
 Data Simply, Inc.
 ========
 <a href="http://datasimply.com/">http://datasimply.com/</a>

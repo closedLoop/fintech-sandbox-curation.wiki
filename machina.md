@@ -1,4 +1,4 @@
-[[images/Machina.png]]
+[[images/machina.png]]
 Machina
 ========
 <a href="https://machi.na/">https://machi.na/</a>

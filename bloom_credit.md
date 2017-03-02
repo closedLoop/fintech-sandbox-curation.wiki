@@ -1,4 +1,4 @@
-[[images/Bloom Credit.png]]
+[[images/bloom_credit.png]]
 Bloom Credit
 ========
 <a href="http://www.bloomcred.it/">http://www.bloomcred.it/</a>

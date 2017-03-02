@@ -1,4 +1,4 @@
-[[images/VendorMach.png]]
+[[images/vendormach.png]]
 VendorMach
 ========
 <a href="http://vendormach.com/">http://vendormach.com/</a>

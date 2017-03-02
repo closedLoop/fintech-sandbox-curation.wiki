@@ -1,4 +1,4 @@
-[[images/Koyfin.png]]
+[[images/koyfin.png]]
 Koyfin
 ========
 <a href="https://www.koyfin.com/">https://www.koyfin.com/</a>

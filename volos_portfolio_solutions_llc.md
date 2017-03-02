@@ -1,4 +1,4 @@
-[[images/Volos Portfolio Solutions, LLC.png]]
+[[images/volos_portfolio_solutions_llc.png]]
 Volos Portfolio Solutions, LLC
 ========
 <a href="http://www.volossoftware.com/">http://www.volossoftware.com/</a>

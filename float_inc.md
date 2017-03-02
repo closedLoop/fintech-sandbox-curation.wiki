@@ -1,4 +1,4 @@
-[[images/Float, Inc..png]]
+[[images/float_inc.png]]
 Float, Inc.
 ========
 <a href="https://floatcredit.com/">https://floatcredit.com/</a>

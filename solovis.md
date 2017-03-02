@@ -1,4 +1,4 @@
-[[images/Solovis.png]]
+[[images/solovis.png]]
 Solovis
 ========
 <a href="https://www.solovis.com/">https://www.solovis.com/</a>

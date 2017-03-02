@@ -1,4 +1,4 @@
-[[images/Stessa.png]]
+[[images/stessa.png]]
 Stessa
 ========
 <a href="http://www.stessa.co/">http://www.stessa.co/</a>

@@ -1,4 +1,4 @@
-[[images/Panalytics.png]]
+[[images/panalytics.png]]
 Panalytics
 ========
 <a href="http://panalyticsco.com/">http://panalyticsco.com/</a>

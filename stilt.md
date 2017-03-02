@@ -1,4 +1,4 @@
-[[images/Stilt.png]]
+[[images/stilt.jpg]]
 Stilt
 ========
 <a href="https://www.facebook.com/yourstilt">https://www.facebook.com/yourstilt</a>

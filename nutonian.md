@@ -1,4 +1,4 @@
-[[images/Nutonian.png]]
+[[images/nutonian.png]]
 Nutonian
 ========
 <a href="http://www.nutonian.com/">http://www.nutonian.com/</a>

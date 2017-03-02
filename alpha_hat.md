@@ -1,4 +1,4 @@
-[[images/Alpha Hat.png]]
+[[images/alpha_hat.png]]
 Alpha Hat
 ========
 <a href="http://www.alphahat.com/about/">http://www.alphahat.com/about/</a>

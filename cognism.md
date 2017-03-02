@@ -1,4 +1,4 @@
-[[images/Cognism.png]]
+[[images/cognism.png]]
 Cognism
 ========
 <a href="http://www.cognism.com/">http://www.cognism.com/</a>

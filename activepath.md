@@ -1,4 +1,4 @@
-[[images/ActivePath.png]]
+[[images/activepath.jpg]]
 ActivePath
 ========
 <a href="http://www.activepath.com/">http://www.activepath.com/</a>

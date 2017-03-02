@@ -1,4 +1,4 @@
-[[images/Prophis Technologies.png]]
+[[images/prophis_technologies.png]]
 Prophis Technologies
 ========
 <a href="http://www.prophis.com/">http://www.prophis.com/</a>

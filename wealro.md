@@ -1,4 +1,4 @@
-[[images/WealRo.png]]
+[[images/wealro.png]]
 WealRo
 ========
 <a href="http://www.wealro.com/">http://www.wealro.com/</a>

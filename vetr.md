@@ -1,4 +1,4 @@
-[[images/Vetr.png]]
+[[images/vetr.png]]
 Vetr
 ========
 <a href="https://www.vetr.com/">https://www.vetr.com/</a>

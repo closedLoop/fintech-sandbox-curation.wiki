@@ -1,4 +1,4 @@
-[[images/Cache.png]]
+[[images/cache.png]]
 Cache
 ========
 <a href="http://www.cache.ai">http://www.cache.ai</a>

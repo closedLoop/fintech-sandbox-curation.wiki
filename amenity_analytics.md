@@ -1,4 +1,4 @@
-[[images/Amenity Analytics.png]]
+[[images/amenity_analytics.png]]
 Amenity Analytics
 ========
 <a href="http://www.amenityanalytics.com/">http://www.amenityanalytics.com/</a>

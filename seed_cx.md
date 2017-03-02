@@ -1,4 +1,4 @@
-[[images/Seed CX.png]]
+[[images/seed_cx.png]]
 Seed CX
 ========
 <a href="http://seedcx.com/">http://seedcx.com/</a>

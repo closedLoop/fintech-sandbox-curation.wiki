@@ -1,4 +1,4 @@
-[[images/Trigger.png]]
+[[images/trigger.png]]
 Trigger
 ========
 <a href="http://www.triggerfinance.com/">http://www.triggerfinance.com/</a>

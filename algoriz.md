@@ -1,4 +1,4 @@
-[[images/Algoriz.png]]
+[[images/algoriz.png]]
 Algoriz
 ========
 <a href="https://algoriz.com/">https://algoriz.com/</a>

@@ -1,4 +1,4 @@
-[[images/Finvoice.png]]
+[[images/finvoice.png]]
 Finvoice
 ========
 <a href="http://www.finvoice.co/">http://www.finvoice.co/</a>

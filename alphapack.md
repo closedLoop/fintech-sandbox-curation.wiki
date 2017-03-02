@@ -1,4 +1,4 @@
-[[images/AlphaPack.png]]
+[[images/alphapack.png]]
 AlphaPack
 ========
 <a href="https://alphapack.co/">https://alphapack.co/</a>

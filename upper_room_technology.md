@@ -1,4 +1,4 @@
-[[images/Upper Room Technology.png]]
+[[images/upper_room_technology.jpg]]
 Upper Room Technology
 ========
 <a href="http://www.upperroomtechnology.com/">http://www.upperroomtechnology.com/</a>

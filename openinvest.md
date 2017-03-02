@@ -1,4 +1,4 @@
-[[images/OpenInvest.png]]
+[[images/openinvest.png]]
 OpenInvest
 ========
 <a href="https://www.openinvest.co/">https://www.openinvest.co/</a>

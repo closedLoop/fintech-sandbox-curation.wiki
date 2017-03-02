@@ -1,4 +1,4 @@
-[[images/FutureFuel.png]]
+[[images/futurefuel.png]]
 FutureFuel
 ========
 <a href="https://www.facebook.com/FutureFuelmarketplace/">https://www.facebook.com/FutureFuelmarketplace/</a>

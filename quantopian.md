@@ -1,4 +1,4 @@
-[[images/Quantopian.png]]
+[[images/quantopian.png]]
 Quantopian
 ========
 <a href="https://www.quantopian.com/">https://www.quantopian.com/</a>

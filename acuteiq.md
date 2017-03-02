@@ -1,4 +1,4 @@
-[[images/acuteIQ.png]]
+[[images/acuteiq.png]]
 acuteIQ
 ========
 <a href="http://acuteiq.com/">http://acuteiq.com/</a>

@@ -1,4 +1,4 @@
-[[images/Pit.AI.png]]
+[[images/pit_ai.png]]
 Pit.AI
 ========
 <a href="https://www.pit.ai/">https://www.pit.ai/</a>

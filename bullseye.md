@@ -1,4 +1,4 @@
-[[images/Bullseye.png]]
+[[images/bullseye.png]]
 Bullseye
 ========
 <a href="http://www.joinbullseye.com/">http://www.joinbullseye.com/</a>

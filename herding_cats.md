@@ -1,4 +1,4 @@
-[[images/Herding Cats.png]]
+[[images/herding_cats.png]]
 Herding Cats
 ========
 <a href="{ website }">{ website }</a>

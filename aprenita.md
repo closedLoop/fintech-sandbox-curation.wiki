@@ -1,4 +1,4 @@
-[[images/Aprenita.png]]
+[[images/aprenita.png]]
 Aprenita
 ========
 <a href="https://www.aprenita.com/">https://www.aprenita.com/</a>

@@ -1,4 +1,4 @@
-[[images/TRDR, Inc..png]]
+[[images/trdr_inc.png]]
 TRDR, Inc.
 ========
 <a href="http://www.trdr.io/">http://www.trdr.io/</a>

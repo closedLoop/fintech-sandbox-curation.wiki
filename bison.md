@@ -1,4 +1,4 @@
-[[images/Bison.png]]
+[[images/bison.png]]
 Bison
 ========
 <a href="https://www.bison.co/">https://www.bison.co/</a>

@@ -1,4 +1,4 @@
-[[images/Samurai.png]]
+[[images/samurai.png]]
 Samurai
 ========
 <a href="http://bit.ly/2b8zz9d">http://bit.ly/2b8zz9d</a>

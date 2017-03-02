@@ -1,4 +1,4 @@
-[[images/CircleUp.png]]
+[[images/circleup.png]]
 CircleUp
 ========
 <a href="https://circleup.com/">https://circleup.com/</a>
