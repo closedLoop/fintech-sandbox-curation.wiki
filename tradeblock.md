@@ -2,6 +2,7 @@
 TradeBlock
 ========
 <a href="https://www.tradeblock.com">https://www.tradeblock.com</a>
+
 <a href="http://fintechsandbox.org/partner/tradeblock-0">Public Sandbox Description</a>
 
 TradeBlock serves financial institutions with execution and analysis tools that capitalize on the potential of block chain technologies. We provide live and historical data for all aspects of the digital currency economy. At the highest level, that data is comprised of three categories:

@@ -2,6 +2,7 @@
 Intrinio
 ========
 <a href="https://www.intrinio.com/">https://www.intrinio.com/</a>
+
 <a href="http://fintechsandbox.org/partner/intrinio">Public Sandbox Description</a>
 
 Intrinio provides access to a wealth of financial data through an API for the lowest cost in the world. 

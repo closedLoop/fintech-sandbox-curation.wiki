@@ -2,6 +2,7 @@
 Associated Press
 ========
 <a href="http://www.AP.org">http://www.AP.org</a>
+
 <a href="http://fintechsandbox.org/partner/associated-press">Public Sandbox Description</a>
 
 The Associated Press is the world’s largest news company with over 2000 reporters and 118 news bureaus around the world. AP is proud to provide FinTech Sandbox companies access to AP’s agenda-setting business and political news archive and real-time feed. From predictive analytics to risk identification and early-warning, AP’s news and data can add a rich layer of ‘Why?” to any financial application.

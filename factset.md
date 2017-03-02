@@ -2,6 +2,7 @@
 FactSet
 ========
 <a href="http://www.factset.com/">http://www.factset.com/</a>
+
 <a href="http://fintechsandbox.org/partner/factset">Public Sandbox Description</a>
 
 FactSet is a leading provider of financial data and analytic applications for investment professionals around the globe. Partner with FactSet for your data needs and gain a solution that encompasses best-of-breed content and powerful delivery options. From market and industry intelligence to detailed company information, FactSet combines global coverage, deep history, and unparalleled transparency. FactSet will work with you and your data delivery requirements to make sure you get the data you need, delivered the way you want it.

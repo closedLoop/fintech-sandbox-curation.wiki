@@ -2,6 +2,7 @@
 Data Simply
 ========
 <a href="http://datasimply.com/">http://datasimply.com/</a>
+
 <a href="http://fintechsandbox.org/partner/data-simply">Public Sandbox Description</a>
 
 Data Simply uses machine intelligence to see insights from unstructured data (words) to solve the hardest problems in business. We've trained our proprietary semantic engine to give financial professionals an information advantage. We analyze large volumes of words in company SEC filings, turning that into actionable financial signals. It lets you easily get beyond the numbers. Now analysts see what to focus on, bankers know their clients faster, and asset managers can be proactive. More broadly, our engine can be used to mine words in other types of documents for risk management and related outcomes. Developed by our team with deep financial services and engineering expertise, the technology is used by some of biggest financial firms in the world.

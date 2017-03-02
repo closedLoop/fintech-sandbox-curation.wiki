@@ -2,6 +2,7 @@
 Morningstar, Inc.
 ========
 <a href="http://corporate1.morningstar.com/US/How-Morningstar-Helps-Alliances-and-Redistributors/">http://corporate1.morningstar.com/US/How-Morningstar-Helps-Alliances-and-Redistributors/</a>
+
 <a href="http://fintechsandbox.org/partner/morningstar-inc">Public Sandbox Description</a>
 
 Enhance Solutions With Quality Content

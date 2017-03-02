@@ -2,6 +2,7 @@
 Estimize
 ========
 <a href="http://www.estimize.com/">http://www.estimize.com/</a>
+
 <a href="http://fintechsandbox.org/partner/estimize">Public Sandbox Description</a>
 
 Estimize is an open financial estimates platform which facilitates the aggregation of fundamental estimates from independent, buy-side, and sell-side analysts, along with those of private investors and students. By sourcing estimates from a diverse community of individuals, Estimize provides both a more accurate and more representative view of expectations compared to sell side only data sets which suffer from several severe biases.

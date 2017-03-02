@@ -2,6 +2,7 @@
 Exchange Data International
 ========
 <a href="http://www.exchange-data.com/">http://www.exchange-data.com/</a>
+
 <a href="http://fintechsandbox.org/partner/exchange-data-international">Public Sandbox Description</a>
 
 Take Advantage of EDI’s Comprehensive and Complete Securities Reference Data for Equities and Fixed Income Instruments Around the Globe 

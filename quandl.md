@@ -2,6 +2,7 @@
 Quandl
 ========
 <a href="https://quandl.com">https://quandl.com</a>
+
 <a href="http://fintechsandbox.org/partner/quandl">Public Sandbox Description</a>
 
 Quandl is a Data Platform

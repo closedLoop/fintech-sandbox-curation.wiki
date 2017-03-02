@@ -2,6 +2,7 @@
 Quovo
 ========
 <a href="http://www.quovo.com">http://www.quovo.com</a>
+
 <a href="http://fintechsandbox.org/partner/quovo">Public Sandbox Description</a>
 
 Quovo is a data platform providing insights and connectivity for millions of financial accounts across thousands of institutions. With industry-leading APIs, modular applications, and enterprise solutions, Quovo makes it easier than ever to connect with your client’s financial life. Today, hundreds of institutions, thousands of advisors, and millions of end-users rely on Quovo’s technology for account aggregation, bank authentication and ongoing insights to build better financial futures.

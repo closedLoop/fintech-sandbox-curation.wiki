@@ -2,6 +2,7 @@
 Thomson Reuters
 ========
 <a href="http://thomsonreuters.com/">http://thomsonreuters.com/</a>
+
 <a href="http://fintechsandbox.org/partner/thomson-reuters">Public Sandbox Description</a>
 
 Start-ups start here: Content and capabilities to innovate and identify opportunities

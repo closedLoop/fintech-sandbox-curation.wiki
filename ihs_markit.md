@@ -2,6 +2,7 @@
 IHS Markit
 ========
 <a href="https://www.markit.com/">https://www.markit.com/</a>
+
 <a href="http://fintechsandbox.org/partner/ihs-markit">Public Sandbox Description</a>
 
 Start with Markit.  We provide growing companies with the information and data they need to scale their business and enhance their products.  

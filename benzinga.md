@@ -2,6 +2,7 @@
 Benzinga
 ========
 <a href="http://www.benzinga.com/">http://www.benzinga.com/</a>
+
 <a href="http://fintechsandbox.org/partner/benzinga">Public Sandbox Description</a>
 
 Who we are

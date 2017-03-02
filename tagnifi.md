@@ -2,6 +2,7 @@
 TagniFi
 ========
 <a href="https://www.tagnifi.com">https://www.tagnifi.com</a>
+
 <a href="http://fintechsandbox.org/partner/tagnifi">Public Sandbox Description</a>
 
 TagniFi is bringing financial data into the modern age with affordable subscriptions for investment-grade data.

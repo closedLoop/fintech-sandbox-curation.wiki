@@ -2,6 +2,7 @@
 EDGAR Online
 ========
 <a href="http://www.edgar-online.com">http://www.edgar-online.com</a>
+
 <a href="http://fintechsandbox.org/partner/edgar-online">Public Sandbox Description</a>
 
 For more than 18 years, EDGAR®Online has been a leader in helping professionals uncover intelligence from SEC filed financial disclosures, offering distribution of company data and public filings for equities, mutual funds, and other publicly traded assets through online subscriptions and data licenses. 

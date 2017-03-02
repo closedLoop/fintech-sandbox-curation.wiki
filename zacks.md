@@ -2,6 +2,7 @@
 Zacks
 ========
 <a href="http://www.zacksdata.com">http://www.zacksdata.com</a>
+
 <a href="http://fintechsandbox.org/partner/zacks">Public Sandbox Description</a>
 
 Zacks began in 1978 collecting the individual EPS estimates for over 4,400 US and Canadian companies made by 3,000 analysts employed by 180 US brokerage firms. We aggregate this information to form the consensus of the brokerage analyst estimates of future earnings per share, and in fact, we originated the concept of the EPS surprise in 1981 by comparing reported EPS to our consensus of analyst EPS forecasts for the quarter. In the early 1990s, we developed consensus estimates of other key investment metrics such as brokerage analyst stock ratings, forecasts of future sales, and target prices.

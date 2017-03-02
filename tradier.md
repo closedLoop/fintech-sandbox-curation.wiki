@@ -2,6 +2,7 @@
 Tradier
 ========
 <a href="https://tradier.com/">https://tradier.com/</a>
+
 <a href="http://fintechsandbox.org/partner/tradier">Public Sandbox Description</a>
 
 Tradier’s open platform lets self-directed traders choose their own trading experience and makes it easy for developers to enhance and explore new capabilities. We’ve created a dynamic toolbox of REST-based APIs designed to empower developers to build engaging new trading experiences for investors. Our technology and competitive trading prices are designed to connect traders and developers and create a feedback loop of continued innovation.

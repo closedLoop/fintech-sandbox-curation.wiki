@@ -2,6 +2,7 @@
 SIX Financial Information
 ========
 <a href="http://www.six-financial-information.com">http://www.six-financial-information.com</a>
+
 <a href="http://fintechsandbox.org/partner/six-financial-information">Public Sandbox Description</a>
 
 SIX Financial Information is a leading provider of first-rate market and reference data services and solutions.  SIX aggregates data - directly and in real-time - from over 1,500 exchanges and third party sources, covering the world’s major trading venues. 

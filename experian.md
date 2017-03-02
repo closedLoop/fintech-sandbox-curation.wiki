@@ -2,6 +2,7 @@
 Experian
 ========
 <a href="http://www.experian.com">http://www.experian.com</a>
+
 <a href="http://fintechsandbox.org/partner/experian">Public Sandbox Description</a>
 
 Experian Business Information Services is a leader in providing data and predictive insights to organizations, helping them mitigate risk and improve profitability. The company’s business database provides comprehensive, third-party-verified information on 99.9 percent of all U.S. companies, with the industry’s most extensive data on the broad spectrum of small and midsize businesses.

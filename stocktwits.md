@@ -2,6 +2,7 @@
 StockTwits
 ========
 <a href="http://stocktwits.com">http://stocktwits.com</a>
+
 <a href="http://fintechsandbox.org/partner/stocktwits">Public Sandbox Description</a>
 
 StockTwits is the largest social network for investors and traders to contribute ideas on trading, sentiment, and breaking news, in real time. With over 70 thousand messages a day, StockTwits provides a global perspective to local trends in the market.

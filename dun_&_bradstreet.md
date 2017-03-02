@@ -2,6 +2,7 @@
 Dun & Bradstreet
 ========
 <a href="http://www.dnb.com/capital-markets">http://www.dnb.com/capital-markets</a>
+
 <a href="http://fintechsandbox.org/partner/dun-bradstreet">Public Sandbox Description</a>
 
 Dun & Bradstreet is a trusted source of business intelligence on public and private companies. We offer unique, premium data sets that meet the needs of enterprise data and compliance specialists, as well as trading and investment professionals. By delivering the most comprehensive databases, and accurate entity models, we enable firms to meet regulatory requirements while increasing efficiency and outperforming benchmarks. The reduced complexity from greater visibility into corporate hierarchies helps streamline operations, ultimately reducing the total cost of ownership for corporate entity data. Dun & Bradstreet partners with some of the world’s leading market data aggregators. Dun & Bradstreet is headquartered in Short Hills, NJ with offices around the globe.

@@ -2,6 +2,7 @@
 Moody's Analytics
 ========
 <a href="http://www.moodysanalytics.com">http://www.moodysanalytics.com</a>
+
 <a href="http://fintechsandbox.org/partner/moodys-analytics">Public Sandbox Description</a>
 
 Moody’s Analytics helps capital markets and risk management professionals worldwide respond to an evolving marketplace with confidence. The company offers unique tools and best practices for measuring and managing risk through expertise and experience in credit analysis, economic research and financial risk management. By providing leading-edge software, advisory services, and research, including the proprietary analysis of Moody’s Investors Service, Moody’s Analytics integrates and customizes its offerings to address specific business challenges. Moody's Analytics is a subsidiary of Moody's Corporation (NYSE: MCO), which reported revenue of $3.5 billion in 2015, employs approximately 10,900 people worldwide and maintains a presence in 36 countries. Further information is available at moodysanalytics.com.

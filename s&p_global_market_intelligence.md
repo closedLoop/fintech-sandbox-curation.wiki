@@ -2,6 +2,7 @@
 S&P Global Market Intelligence
 ========
 <a href="http://www.spglobal.com/marketintelligence">http://www.spglobal.com/marketintelligence</a>
+
 <a href="http://fintechsandbox.org/partner/sp-global-market-intelligence">Public Sandbox Description</a>
 
 Accelerate your potential and innovate with diverse data sets.

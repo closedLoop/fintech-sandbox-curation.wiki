@@ -2,6 +2,7 @@
 Xignite
 ========
 <a href="http://www.xignite.com">http://www.xignite.com</a>
+
 <a href="http://fintechsandbox.org/partner/xignite">Public Sandbox Description</a>
 
 Xignite, Inc. is the leading provider of market data cloud solutions.  Xignite makes sourcing and integrating real-time and reference market data into apps and devices easy and more cost-effective than alternative data feeds.  The Silicon Valley-based company is helping fuel FinTech innovation by powering web sites and apps for more than 1000 financial services, media, software and corporate clients, including FinTech standouts Betterment, FutureAdvisor, Personal Capital, SigFig, StockTwits, Wealthfront, Wealthminder and Yodlee.  The company’s platform also powers private data distribution solutions for exchanges, market data vendors and financial institutions, including NASDAQ OMX, NYSE Technologies, Direct Edge and SIX Financial Information.

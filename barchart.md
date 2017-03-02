@@ -2,6 +2,7 @@
 Barchart
 ========
 <a href="http://www.barchartmarketdata.com/">http://www.barchartmarketdata.com/</a>
+
 <a href="http://fintechsandbox.org/partner/barchart">Public Sandbox Description</a>
 
 Barchart is a financial technology firm focused on market data and trading solutions. Barchart sources market data directly from exchanges around the world and collects information from fundamental data providers, news and government agencies.. In addition to collecting, processing and distributing market data, Barchart facilitates futures order routing for brokers and individuals through their trading software.
